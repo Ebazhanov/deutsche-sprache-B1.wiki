@@ -1,6 +1,6 @@
 Die Liste enthält alle unregelmäßigen Verben von A1, A2, B1.
 Die meisten trennbaren Verben finden Sie unter der Grundform.
-Beispiel: mitbringen > 
+Beispiel: mitbringen > bringen;abfahren > fahren
 
 |    *Infinitiv*|*Präsens*    |*Präteritum*    |*Perfekt*         | *RU* |
 |---------------| ----------- |--------------- |----------------- |---------- |
