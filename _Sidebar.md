@@ -1,6 +1,6 @@
   * [Ihre Bitte um mehr Informationen](Ihre-Bitte-um-mehr-Informationen)
+  * [Deutsche-Begrüßungen](./Deutsche-Begrüßungen)
   * Schreiben B1 zur Prüfung
-    * [Deutsche-Begrüßungen](./Deutsche-Begrüßungen)
     * [Krankenversichertenkarte](./Krankenversichertenkarte)
     * [german](./german)
 
