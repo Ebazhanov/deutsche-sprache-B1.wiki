@@ -2,7 +2,6 @@
   * [Deutsche-Begrüßungen](./Deutsche-Begrüßungen)
   * Schreiben B1 zur Prüfung
     * [Krankenversichertenkarte](./Krankenversichertenkarte)
-    * [german](./german)
   * Stories
     * [47.-Eine gute Freundschaft](./47.-Eine gute Freundschaft)
 
