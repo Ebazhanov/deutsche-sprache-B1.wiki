@@ -1,0 +1,7 @@
+Die Liste enthält alle unregelmäßigen Verben von A1, A2, B1.
+Die meisten trennbaren Verben finden Sie unter der Grundform.
+Beispiel: mitbringen > 
+
+|    *Infinitiv*|*Präsens*    |*Präteritum*    |*Perfekt*         | *RU* |
+|---------------| ----------- |--------------- |----------------- |---------- |
+| abreißen      | er reißt ab | er riss ab     | er hat abgerissen| оторвать |
