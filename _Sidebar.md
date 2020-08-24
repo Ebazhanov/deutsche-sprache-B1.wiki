@@ -1,9 +1,12 @@
   * [Ihre Bitte um mehr Informationen](Ihre-Bitte-um-mehr-Informationen)
   * [Deutsche-Begrüßungen](./Deutsche-Begrüßungen)
+
   * Schreiben B1 zur Prüfung
     * [Krankenversichertenkarte](./Krankenversichertenkarte)
+
   * Stories
-    * [47.-Eine-gute-Freundschaft](./47.-Eine-gute-Freundschaft)
+    * [Eine-gute-Freundschaft](./Eine-gute-Freundschaft)
+
   * Verben
     * [Unregelmäßigen-(A1-A2-B1)](./Unregelmäßigen-(A1-A2-B1))
 
